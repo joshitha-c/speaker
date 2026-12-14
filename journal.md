@@ -44,3 +44,21 @@ in this part,this was the one of the most difficult part as i had to verify each
 <img width="1016" height="827" alt="image" src="https://github.com/user-attachments/assets/605acd15-1fe0-4d03-be34-947a7c5f072d" />
 <img width="1331" height="743" alt="image" src="https://github.com/user-attachments/assets/6f9e87a4-a409-4222-b3e1-97bc9977ab03" />
 <img width="555" height="467" alt="image" src="https://github.com/user-attachments/assets/945ffdc3-098b-427f-87a6-762f4bd558e1" />
+## hrs spent: 1
+# date: 14/12
+### Journal7:
+in this part,i had worked on adding the user interface to speaker so that I can control the speaker without having to use another device.i added a display to show details like the current audio source,track information,volume level,battery percentage and connection status.i also included a rotary encoder and physical buttons for controlling playback,changing tracks,switching between audio sources and navigating the menu.i planned the connections with the esp32 so that all these controls work with the features developed in the previous blocks.
+<img width="1193" height="610" alt="image" src="https://github.com/user-attachments/assets/4fdd59c9-3dbe-4c54-86d7-2ff263c27760" />
+## hrs spent: 1
+# date: 14/12
+### Journal8:
+in this part,i worked on selecting the speaker drivers for speakers,including the left,right and dedicated speakers.i also focused on matching them with the amplifiers and planning the crossover settings using the dsp so that each speaker handles the right range of frequencies.along with that,i looked into speaker protection, impedance, power.i also started considering the physical mounting and also, internal volume and whether to use passive radiator.
+<img width="1155" height="840" alt="image" src="https://github.com/user-attachments/assets/4a913264-68cd-4af7-93db-6458fcd28748" />
+## hrs spent: 1
+# date: 14/12
+### Journal9:
+in this part,i had checked all the parts and assigned all the footprints manually and then i had run the drc and fixed all the errors.
+<img width="1650" height="885" alt="image" src="https://github.com/user-attachments/assets/881c48e7-555e-4787-896b-b852509dcd2f" />
+<img width="1651" height="882" alt="image" src="https://github.com/user-attachments/assets/5ca1304d-ca0d-4f06-99f7-e9b76664917f" />
+<img width="1652" height="881" alt="image" src="https://github.com/user-attachments/assets/37a96056-1c2a-434d-b97d-be9e13942339" />
+<img width="708" height="667" alt="image" src="https://github.com/user-attachments/assets/7c55556e-675d-4d25-9563-1b5be9e4853d" />
