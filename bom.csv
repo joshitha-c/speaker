@@ -1,0 +1,76 @@
+Name,Purpose,Quantity,Total Cost (USD),Link,Distributor
+ESP32-WROOM-32E,Main microcontroller with Bluetooth audio,1,,https://www.lcsc.com/search?q=ESP32-WROOM-32E,LCSC
+ADAU1701 DSP,"Audio crossover, EQ and volume",1,,https://www.lcsc.com/search?q=ADAU1701,LCSC
+TPA3116D2DADR amplifier,Class-D amp for left/right and subwoofer,2,,https://www.lcsc.com/search?q=TPA3116D2DADR,LCSC
+TPS54360DDA buck converter,Makes the +5V and +3.3V rails from the battery,2,,https://www.lcsc.com/search?q=TPS54360DDA,LCSC
+BQ25798RQMR charger,4S battery charger with power path and battery monitor,1,,https://www.lcsc.com/search?q=BQ25798RQMR,LCSC
+STUSB4500QTR,USB-C Power Delivery controller for charging,1,,https://www.lcsc.com/search?q=STUSB4500QTR,LCSC
+BQ7791501PWR,4S battery protection,1,,https://www.lcsc.com/search?q=BQ7791501PWR,LCSC
+PCM2902CDB,USB audio input,1,,https://www.lcsc.com/search?q=PCM2902CDB,LCSC
+TS5A22362DRCR,Switches between USB and AUX audio,1,,https://www.lcsc.com/search?q=TS5A22362DRCR,LCSC
+CH340C,USB-to-serial for programming,1,,https://www.lcsc.com/search?q=CH340C,LCSC
+24LC64 EEPROM,Stores the DSP program,1,,https://www.lcsc.com/search?q=24LC64,LCSC
+USBLC6-2SC6,USB ESD protection,2,,https://www.lcsc.com/search?q=USBLC6-2SC6,LCSC
+LP2985IM5-4.0 LDO,4.0V supply for the OLED,1,,https://www.lcsc.com/search?q=LP2985IM5-4.0,LCSC
+FZT953 transistor,1.8V regulator for the DSP core,1,,https://www.lcsc.com/search?q=FZT953,LCSC
+IRF4905 P-MOSFET,Reverse battery protection,1,,https://www.lcsc.com/search?q=IRF4905,LCSC
+CSD18532Q5B MOSFET,Battery charge/discharge switches,2,,https://www.lcsc.com/search?q=CSD18532Q5B,LCSC
+UG-2864HSWEG01 OLED 0.96in,"Shows source, track, volume and battery",1,,https://www.digikey.com/en/products/result?keywords=UG-2864HSWEG01,Digikey
+PEC11R-4220F-S0024 encoder,Volume knob with push,1,,https://www.mouser.com/c/?q=PEC11R-4220F-S0024,Mouser
+TL3342F160QG tactile switch,"Reset, boot and 5 user buttons",7,,https://www.lcsc.com/search?q=TL3342F160QG,LCSC
+USB-C 16P HRO TYPE-C-31-M-12,Programming and USB audio ports,2,,https://www.lcsc.com/search?q=TYPE-C-31-M-12,LCSC
+USB-C GCT USB4125 6P,USB-C PD charging port,1,,https://www.mouser.com/c/?q=USB4125,Mouser
+3.5mm jack CUI SJ1-3525N,AUX audio input,1,,https://www.digikey.com/en/products/result?keywords=SJ1-3525N,Digikey
+microSD socket Hirose DM3AT-SF-PEJM5,Music from SD card,1,,https://www.lcsc.com/search?q=DM3AT-SF-PEJM5,LCSC
+JST VH 2-pin B2P-VH(LF)(SN),"Battery, power switch and speaker connectors",5,,https://www.lcsc.com/product-detail/C160315.html,LCSC
+JST XH 5-pin B5B-XH-A,4S balance lead,1,,https://www.lcsc.com/search?q=B5B-XH-A,LCSC
+JST XH 2-pin B2B-XH-A,NTC thermistor lead,1,,https://www.lcsc.com/search?q=B2B-XH-A,LCSC
+Pin header 2.54mm,DSP programming and EEPROM write headers,2,,https://www.lcsc.com/search?q=pin+header+2.54mm+1x4,LCSC
+Mini blade fuse holder Keystone 3568,Holds the 10A main fuse,1,,https://www.mouser.com/c/?q=Keystone+3568,Mouser
+10A mini blade fuse,Main battery fuse,1,,https://www.lcsc.com/search?q=mini+blade+fuse+10A,LCSC
+10uH inductor 12x12mm,Amplifier output filters,8,,https://www.lcsc.com/search?q=10uH+12x12+shielded+inductor,LCSC
+Shielded inductors 7x7mm,"Buck converter and charger inductors (8.2uH, 10uH, 2.2uH)",3,,https://www.lcsc.com/search?q=7x7+shielded+power+inductor,LCSC
+BLM18PG221SN1 ferrite bead,OLED supply filter,1,,https://www.lcsc.com/search?q=BLM18PG221SN1,LCSC
+B560C Schottky diode,Buck converter catch diodes,2,,https://www.lcsc.com/search?q=B560C,LCSC
+SMAJ22CA TVS,USB-C charge input surge protection,1,,https://www.lcsc.com/search?q=SMAJ22CA,LCSC
+PESD5V0S1BA ESD diode,Encoder and button ESD protection,4,,https://www.lcsc.com/search?q=PESD5V0S1BA,LCSC
+TPD1E10B06DPYR ESD diode,Audio input ESD protection,2,,https://www.lcsc.com/search?q=TPD1E10B06DPYR,LCSC
+BZT52C12 Zener,Gate clamp for reverse protection FET,1,,https://www.lcsc.com/search?q=BZT52C12,LCSC
+Green LED 0603,Charging status light,1,,https://www.lcsc.com/search?q=LED+0603+green,LCSC
+Crystals HC49-SMD,"12.288MHz for the DSP, 12MHz for USB audio",2,,https://www.lcsc.com/search?q=HC-49SMD+crystal,LCSC
+3mOhm 2512 shunt resistor,Battery current sensing,1,,https://www.lcsc.com/search?q=WSK2512+3mR,LCSC
+Resistors 0603 (1%),"Pull-ups, dividers, feedback and filters (about 40 values)",106,,https://www.lcsc.com/search?q=0603+1%25+resistor,LCSC
+1uF capacitors 0603,Decoupling and filtering,23,,https://www.lcsc.com/search?q=1uF+0603+capacitor,LCSC
+100nF capacitors 0603,Decoupling,20,,https://www.lcsc.com/search?q=100nF+0603+capacitor,LCSC
+10uF capacitors 1210,Power filtering,12,,https://www.lcsc.com/search?q=10uF+1210+capacitor,LCSC
+220nF capacitors 0603,Amplifier bootstrap,8,,https://www.lcsc.com/search?q=220nF+0603+capacitor,LCSC
+10uF capacitors 0805,Power filtering,7,,https://www.lcsc.com/search?q=10uF+0805+capacitor,LCSC
+1uF capacitors 0805,Decoupling and filtering,7,,https://www.lcsc.com/search?q=1uF+0805+capacitor,LCSC
+4.7uF capacitors 0805,Filtering and timing,6,,https://www.lcsc.com/search?q=4.7uF+0805+capacitor,LCSC
+1.5uF capacitors 0805,Amplifier input coupling,6,,https://www.lcsc.com/search?q=1.5uF+0805+capacitor,LCSC
+100uF capacitors electrolytic,Bulk amplifier/input supply,5,,https://www.lcsc.com/search?q=100uF+electrolytic+capacitor,LCSC
+1nF capacitors 0603,Filtering and timing,5,,https://www.lcsc.com/search?q=1nF+0603+capacitor,LCSC
+5.6nF capacitors 0603,Filtering and timing,4,,https://www.lcsc.com/search?q=5.6nF+0603+capacitor,LCSC
+2.2uF capacitors 1206,Filtering and timing,4,,https://www.lcsc.com/search?q=2.2uF+1206+capacitor,LCSC
+47uF capacitors 1210,Bulk power,4,,https://www.lcsc.com/search?q=47uF+1210+capacitor,LCSC
+680nF capacitors 1206,Amplifier output filters,4,,https://www.lcsc.com/search?q=680nF+1206+capacitor,LCSC
+2.2uF capacitors 0805,Filtering and timing,3,,https://www.lcsc.com/search?q=2.2uF+0805+capacitor,LCSC
+22pF capacitors 0603,Filtering and timing,2,,https://www.lcsc.com/search?q=22pF+0603+capacitor,LCSC
+39pF capacitors 0603,Filtering and timing,2,,https://www.lcsc.com/search?q=39pF+0603+capacitor,LCSC
+27pF capacitors 0603,Filtering and timing,2,,https://www.lcsc.com/search?q=27pF+0603+capacitor,LCSC
+1uF capacitors 1206,Decoupling and filtering,2,,https://www.lcsc.com/search?q=1uF+1206+capacitor,LCSC
+47nF capacitors 0603,Filtering and timing,2,,https://www.lcsc.com/search?q=47nF+0603+capacitor,LCSC
+10nF capacitors 0603,Filtering and timing,2,,https://www.lcsc.com/search?q=10nF+0603+capacitor,LCSC
+22uF capacitors 0805,Bulk power,1,,https://www.lcsc.com/search?q=22uF+0805+capacitor,LCSC
+15nF capacitors 0603,Filtering and timing,1,,https://www.lcsc.com/search?q=15nF+0603+capacitor,LCSC
+56nF capacitors 0603,Filtering and timing,1,,https://www.lcsc.com/search?q=56nF+0603+capacitor,LCSC
+6.8nF capacitors 0603,Filtering and timing,1,,https://www.lcsc.com/search?q=6.8nF+0603+capacitor,LCSC
+3.3nF capacitors 0603,Filtering and timing,1,,https://www.lcsc.com/search?q=3.3nF+0603+capacitor,LCSC
+47uF capacitors 1206,Bulk power,1,,https://www.lcsc.com/search?q=47uF+1206+capacitor,LCSC
+Dayton Audio ND65-4 2.5in full-range,Left and right speakers,2,,https://www.daytonaudio.com/product/63/nd65-4-2-1-2-aluminum-cone-full-range-driver-4-ohm,Parts Express
+Dayton Audio ND105-4 4in woofer,Subwoofer,1,,https://daytonaudio.com/product/55/nd105-4-4-aluminum-cone-midbass-driver-4-ohm,Parts Express
+Dayton Audio ND105-PR passive radiator,Bass passive radiators,2,,https://www.daytonaudio.com/product/1554/nd105-pr-4-aluminum-cone-passive-radiator,Parts Express
+PCB 4-layer 210x125mm,Main PCBs,5,,https://jlcpcb.com/,JLCPCB
+PCB assembly,"Assembly fees for one board (setup, stencil, soldering)",1,,https://jlcpcb.com/,JLCPCB
+,,,,,
+,,,TOTAL,,
