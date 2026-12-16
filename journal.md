@@ -1,4 +1,4 @@
-## hrs spent: 1
+<img width="812" height="752" alt="image" src="https://github.com/user-attachments/assets/9e65a644-f372-45c0-afe0-d8a53c25e6ea" />## hrs spent: 1
 # date: 9/12
 ### Journal0:
 i set up the first schematic sheet for speaker in kicad with the ESP32 WROOM 32E, the 3.3V decoupling caps,and manual reset and boot buttons so i don't need an auto-reset circuit.for programming i wired up a dedicated usbc port with 5.1k CC resistors, a USBLC6 2SC6 ESD chip, and the CH340C running at 3.3V, keeping its vbus separate from the main rails.i also labeled and reserved the gpios for i2c, i2s, SPI, and the rotary encoder ahead of time, and caught a swapped d+ and d-pair at the ESD chip before moving on to the power block.
@@ -62,3 +62,28 @@ in this part,i had checked all the parts and assigned all the footprints manuall
 <img width="1651" height="882" alt="image" src="https://github.com/user-attachments/assets/5ca1304d-ca0d-4f06-99f7-e9b76664917f" />
 <img width="1652" height="881" alt="image" src="https://github.com/user-attachments/assets/37a96056-1c2a-434d-b97d-be9e13942339" />
 <img width="708" height="667" alt="image" src="https://github.com/user-attachments/assets/7c55556e-675d-4d25-9563-1b5be9e4853d" />
+## hrs spent: 1.25
+# date: 15/12
+### Journal10:
+i had updated all the footprints to the pcb board at first t i got all of the items in a bunch and after that i had to make alayout and arrange all the items to the nearby modules and also ensured that the usb ports are at the edges
+<img width="742" height="713" alt="image" src="https://github.com/user-attachments/assets/9e789111-767a-4710-9042-1895779a5a25" />
+<img width="707" height="757" alt="image" src="https://github.com/user-attachments/assets/11942118-f30d-4244-86c1-15a0eefd9401" />
+<img width="812" height="737" alt="image" src="https://github.com/user-attachments/assets/39320d1a-3b43-45b0-bdb0-2eda5117e0e6" />
+## hrs spent: 2
+# date: 15/12
+### Journal11:
+I had started routing the pcb and first i had re alligned everything and then i had tried routing in the first layer that was F.cu and i tried to route as many as i can
+<img width="977" height="710" alt="image" src="https://github.com/user-attachments/assets/d74960ea-b525-41f5-ae87-6db04c592fec" />
+<img width="792" height="382" alt="image" src="https://github.com/user-attachments/assets/65dbe393-a602-40be-8590-ba34c2441307" />
+## hrs spent: 2
+# date: 17/12
+### Journal12:
+after the front layer i had finished routing the back copper layer and then i had started routing the pwr lines for the pcb using another orange layer and completed it
+<img width="762" height="741" alt="image" src="https://github.com/user-attachments/assets/fda29ebc-e791-4e9a-a246-c20ca48c7427" />
+<img width="783" height="748" alt="image" src="https://github.com/user-attachments/assets/7721f910-7dc9-4b89-ba6e-d9ebeae8970c" />
+## hrs spent: 1.5
+# date: 17/12
+### Journal13:
+i had completeed the routing by re arranging the u14 block because the courtyards were overlapping and then i had ran the ercc and i had got many errors and i fixed each of them many were regarding the unconnected items so i had redo the wiring and then connected all the wires.
+<img width="1180" height="767" alt="image" src="https://github.com/user-attachments/assets/d70ac446-78a8-4013-9cf5-8520e9a04551" />
+<img width="812" height="752" alt="image" src="https://github.com/user-attachments/assets/6fcbe039-3e55-4159-82b9-76c99926ce62" />
