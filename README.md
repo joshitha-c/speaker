@@ -1,11 +1,9 @@
 # Bluetooth Speaker
-this a portable 2.1 channel Bluetooth speaker designed to provide high quality audio with multiple input options and offline music playback. It combines Bluetooth audio, USB audio, AUX input, and microSD playback into a single speaker system. The project uses a custom designed PCB with audio processing, amplification, battery management, and user controls integrated into one board.
-
-This project uses an ESP32-WROOM-32E controller, an ADAU1701 DSP, TPA3116D2 Class-D amplifiers, and a rechargeable 4S lithium-ion battery system. It also includes a display, rotary encoder, physical buttons, and a custom designed speaker enclosure.
+this a portable 2.1 channel Bluetooth speaker designed to provide high quality audio with multiple input options and offline music playback. It combines Bluetooth audio, USB audio, aux input, and microSD playback into a single speaker system. The project uses a custom designed PCB with audio processing, amplification, battery management, and user controls integrated into one board.
 
 ## Features
 
-- ESP32 based Bluetooth audio playback
+- esp32 based Bluetooth audio playback
 - ADAU1701 DSP for audio processing and equalization
 - 2.1 channel audio output with left, right, and subwoofer channels
 - TPA3116D2 Class-D amplifiers for driving the speakers
@@ -38,43 +36,15 @@ This project uses an ESP32-WROOM-32E controller, an ADAU1701 DSP, TPA3116D2 Clas
 - assemble the PCB, battery, and speaker drivers inside the custom designed enclosure.
 - perform final audio, thermal, and mechanical testing before normal operation.
 
-# SonicForge – Bill of Materials
+# Bill of Materials
 
-**Total Estimated Cost:** To be calculated after final component selection and verification.
 
-| Name | Purpose | Quantity | Total Cost (USD) | Link | Distributor |
-|---|---|---:|---:|---|---|
-| ESP32-WROOM-32E | Main microcontroller and Bluetooth audio | 1 | TBD | [Link](https://www.espressif.com/) | Espressif |
-| ADAU1701 | Audio processing and crossover DSP | 1 | TBD | [Link](https://www.analog.com/en/products/adau1701.html) | Analog Devices |
-| TPA3116D2 | Class-D audio amplifier | 2 | TBD | [Link](https://www.ti.com/product/TPA3116D2) | Texas Instruments |
-| PCM2902C | USB audio codec | 1 | TBD | [Link](https://www.ti.com/product/PCM2902C) | Texas Instruments |
-| microSD socket | Stores music files for offline playback | 1 | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| 3.5mm AUX jack | Wired audio input | 1 | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| USB-C connector | USB audio and charging connections | As required | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| STUSB4500 | USB-C PD sink controller | 1 | TBD | [Link](https://www.st.com/) | STMicroelectronics |
-| BQ24610 | Battery charging controller candidate | 1 | TBD | [Link](https://www.ti.com/) | Texas Instruments |
-| BQ34Z100-G1 | Battery fuel gauge | 1 | TBD | [Link](https://www.ti.com/) | Texas Instruments |
-| 4S BMS | Battery cell protection and balancing | 1 | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Display module | Shows playback and battery information | 1 | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Rotary encoder | Volume control and menu navigation | 1 | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Push buttons | Playback and source controls | As required | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Buck regulators | Generate required power supply rails | As required | TBD | [Link](https://www.ti.com/) | Texas Instruments |
-| Inductors | Used in switching power supplies and filters | As required | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Capacitors | Power filtering and decoupling | As required | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Resistors | Feedback, pull-ups, voltage dividers and general use | As required | TBD | [Link](https://www.lcsc.com/) | LCSC |
-| Speaker drivers | Left, right and subwoofer audio output | 3 | TBD | To be selected | TBD |
-| Battery pack | Rechargeable 4S lithium-ion power source | 1 | TBD | To be selected | TBD |
-| PCB | Main integrated electronics board | As required | TBD | [Link](https://jlcpcb.com/) | JLCPCB |
-| PCB assembly | Component assembly and soldering | As required | TBD | [Link](https://jlcpcb.com/) | JLCPCB |
-
----
 
 # Schematic
+<img width="1155" height="840" alt="741640182-4a913264-68cd-4af7-93db-6458fcd28748" src="https://github.com/user-attachments/assets/28019774-1d32-4f3e-806d-3229781214f8" />
 
 # PCB
-
+<img width="1180" height="767" alt="745254756-d70ac446-78a8-4013-9cf5-8520e9a04551" src="https://github.com/user-attachments/assets/9f0780f3-7dfa-4991-8f0b-cdeb5ad90646" />
 # 3D View
+<img width="1267" height="742" alt="image" src="https://github.com/user-attachments/assets/20c5e5bd-af77-4c97-ba02-f49ffe43c8e0" />
 
-# Final Assembly
-
-Add images of the completed SonicForge speaker showing the assembled enclosure, speaker drivers, controls, and final product design.
