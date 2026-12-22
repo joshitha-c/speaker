@@ -1,4 +1,4 @@
-<img width="812" height="752" alt="image" src="https://github.com/user-attachments/assets/9e65a644-f372-45c0-afe0-d8a53c25e6ea" />## hrs spent: 1
+## hrs spent: 1
 # date: 9/12
 ### Journal0:
 i set up the first schematic sheet for speaker in kicad with the ESP32 WROOM 32E, the 3.3V decoupling caps,and manual reset and boot buttons so i don't need an auto-reset circuit.for programming i wired up a dedicated usbc port with 5.1k CC resistors, a USBLC6 2SC6 ESD chip, and the CH340C running at 3.3V, keeping its vbus separate from the main rails.i also labeled and reserved the gpios for i2c, i2s, SPI, and the rotary encoder ahead of time, and caught a swapped d+ and d-pair at the ESD chip before moving on to the power block.
