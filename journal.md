@@ -87,3 +87,15 @@ after the front layer i had finished routing the back copper layer and then i ha
 i had completeed the routing by re arranging the u14 block because the courtyards were overlapping and then i had ran the ercc and i had got many errors and i fixed each of them many were regarding the unconnected items so i had redo the wiring and then connected all the wires.
 <img width="1180" height="767" alt="image" src="https://github.com/user-attachments/assets/d70ac446-78a8-4013-9cf5-8520e9a04551" />
 <img width="812" height="752" alt="image" src="https://github.com/user-attachments/assets/6fcbe039-3e55-4159-82b9-76c99926ce62" />
+## hrs spent: 1.5
+# date: 24/12
+### Journal14:
+i had written first basic firmware for speaker, which is just one arduino sketch running on the esp32.right now it turns the speaker into a bluetooth speaker , sends the music to the dsp and amps, and lets you switch between bluetooth, usb and aux .the knob does volume and play/pause, and the five buttons all share a single pin through a resistor ladder, which saved me a few gpios.the little oled shows the source, battery %, song name and a volume bar, and a long press on power puts everything to sleep.i also made it keep the amps muted until the DSP has booted, so there is no loud pop at start up. it's still untested since the PCB isn't here yet.
+<img width="1876" height="846" alt="image" src="https://github.com/user-attachments/assets/a5cbdaae-07b0-4332-98ce-f0a248e2d6cd" />
+## hrs spent: 2
+# date: 24/12
+### Journal15:
+i had made a basic cad case for the pcb i had took the dimension and made an enclosure first and then mde indivual ports for each of it and then created a new file and then i had exported pcb and placed in it and adjusted the pcb so that it fit perfectly.then i had exported all the files to github repo
+<img width="810" height="561" alt="image" src="https://github.com/user-attachments/assets/d4dbcf08-5d3f-4b70-9955-318b01a08b69" />
+<img width="857" height="721" alt="image" src="https://github.com/user-attachments/assets/5334e249-b39a-44c4-8dc3-346cc3e3158d" />
+<img width="865" height="562" alt="image" src="https://github.com/user-attachments/assets/7dca8fd7-4c68-45a0-9901-f58d365066a6" />
