@@ -15,7 +15,7 @@ LP2985IM5-4.0 LDO,1,0.5979,0.60,https://www.lcsc.com/search?q=LP2985IM5-4.0,LCSC
 FZT953 transistor,1,0.8455,0.85,https://www.lcsc.com/search?q=FZT953,LCSC
 IRF4905 P-MOSFET,1,0.6079,0.61,https://www.lcsc.com/search?q=IRF4905,LCSC
 CSD18532Q5B MOSFET,2,3.0490,6.10,https://www.lcsc.com/search?q=CSD18532Q5B,LCSC
-UG-2864HSWEG01 OLED 0.96in,1,,,https://www.digikey.com/en/products/result?keywords=UG-2864HSWEG01,Digikey
+UG-2864HSWEG01 OLED 0.96in,1,1.6717,1.67,https://www.lcsc.com/product-image/C160722.html,LCSC (price of similar UG-2864KSWEG01)
 PEC11R-4220F-S0024 encoder,1,2.7799,2.78,https://www.mouser.com/c/?q=PEC11R-4220F-S0024,Mouser
 TL3342F160QG tactile switch,7,0.5840,4.09,https://www.lcsc.com/search?q=TL3342F160QG,LCSC
 USB-C 16P HRO TYPE-C-31-M-12,2,0.1737,0.35,https://www.lcsc.com/search?q=TYPE-C-31-M-12,LCSC
@@ -70,7 +70,9 @@ Resistors 0603 (1%),106,0.0017,0.18,https://www.lcsc.com/search?q=0603+1%25+resi
 Dayton Audio ND65-4 2.5in full-range,2,23.9800,47.96,https://www.daytonaudio.com/product/63/nd65-4-2-1-2-aluminum-cone-full-range-driver-4-ohm,Parts Express
 Dayton Audio ND105-4 4in woofer,1,32.9800,32.98,https://daytonaudio.com/product/55/nd105-4-4-aluminum-cone-midbass-driver-4-ohm,Parts Express
 Dayton Audio ND105-PR passive radiator,2,14.9900,29.98,https://www.daytonaudio.com/product/1554/nd105-pr-4-aluminum-cone-passive-radiator,Parts Express
-PCB 4-layer 210x125mm,5,,,https://jlcpcb.com/,JLCPCB
-PCB assembly,1,,,https://jlcpcb.com/,JLCPCB
+Tenergy 4S1P 14.4V 3350mAh Li-ion pack ,1,65.99,65.99,https://power.tenergy.com/tenergy-li-ion-batterypacks-31021-05,Tenergy
+PCB 4-layer 210x125mm,5,1.8533,9.27,https://jlcpcb.com/,JLCPCB
+"PCB assembly ",1,38.54,38.54,https://jlcpcb.com/,JLCPCB
+Extended part loading fee (est. 40 part types),40,1.53,61.20,https://jlcpcb.com/help/article/pcb-assembly-price,JLCPCB
 ,,,,,
-,,TOTAL,172.29,,
+,,TOTAL,348.96,,
