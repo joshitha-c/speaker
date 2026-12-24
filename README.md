@@ -126,3 +126,5 @@ i used ai only for debuging the firmware and learning about arduino
 # 3D View
 <img width="1267" height="742" alt="image" src="https://github.com/user-attachments/assets/20c5e5bd-af77-4c97-ba02-f49ffe43c8e0" />
 
+# cad case
+<img width="865" height="562" alt="image" src="https://github.com/user-attachments/assets/7dca8fd7-4c68-45a0-9901-f58d365066a6" />
